@@ -1,65 +1,40 @@
 # Hey, I'm Ed
 
-I'm a data scientist. Most of my work has been in fraud modeling and data
-engineering, but outside work I like tennis, piano, photography, and messing
-around with image and video models.
+I work in data science, mostly fraud modeling and data engineering. Outside
+work, I play tennis and piano, take photos, and build tools for questions I keep
+running into.
 
-This is where I put side projects and tools I've made for recurring problems.
-Some are small experiments; the ministry reader has grown into a fuller local app.
+## Projects
 
 ### [Ministry Search RAG](https://github.com/datdatasciguy/ministry-rag-lab)
 
-I built a local reading and question-answering app for a collection that you
-supply. It indexes book sections with source details in SQLite, combines FTS5
-keyword search with optional Nomic text embeddings, and merges the rankings
-with reciprocal rank fusion before a local Ollama model answers from retrieved
-passages. I wanted the answer to lead back to the actual page, rather than just
-sound convincing.
-
-The interface lets you search or ask questions across ministry books, Bible
-verses, and footnotes, with book and author filters when that metadata is
-verified. Numbered citations open source cards with more surrounding text. I
-added checks for citation numbers and quotations, a way to say when the evidence
-doesn't directly answer a question, and a separate opt-in area for extrapolation.
-Longer questions can use a checkpointed deep-research flow. There is also song
-and hymn search with local model review of whole-song meaning, plus
-[desktop installer previews](https://github.com/datdatasciguy/ministry-rag-lab/releases).
-
-This is retrieval and local-model integration, not a new LLM I trained. The
-checks catch some clear mistakes but don't prove every sentence is supported.
-The repo contains the app and [pipeline details](https://github.com/datdatasciguy/ministry-rag-lab/blob/main/docs/model_and_retrieval.md),
-not the private books, lyrics, indexes, or model weights.
+A local reader for books, Bible verses, footnotes, and songs you supply. It
+combines keyword and embedding search, shows the passages behind each answer,
+and lets you open more context around a citation. A local model can answer from
+those passages or run a longer, checkpointed research pass. I added checks for
+citations and quotations, but they cannot prove every claim is supported.
+[Desktop installer previews](https://github.com/datdatasciguy/ministry-rag-lab/releases)
+are available. The repo contains code and
+[pipeline notes](https://github.com/datdatasciguy/ministry-rag-lab/blob/main/docs/model_and_retrieval.md),
+not the books, lyrics, indexes, or model weights. This is retrieval and local
+model integration; I did not train the answer model.
 
 ### [Tennis Match Lab](https://github.com/datdatasciguy/tennis-match-lab)
 
-For comparing players and digging into matches. Right now it's serve and return
-stats from charted matches. I'd like to get into playing styles and matchups
-next. Basically, more numbers to bring into a tennis argument.
+Compare serve and return rates from volunteer-charted matches, then look at
+point-code style features and gaps between players. The reports keep sample
+counts and missing data in view, because a sparse grass-court sample should not
+settle a tennis argument.
 
 ### [Photo Select Lab](https://github.com/datdatasciguy/photo-select-lab)
 
-For sorting through similar photos without opening every file one at a time.
-It groups likely duplicates and puts them in a contact sheet, with a few image
-stats to help compare them.
-
-I'm also working toward bringing over a local GUI I built with AI assistance
-for face swaps and other image/video edits. The useful bits are picking clips,
-previewing masks, comparing results, and keeping track of renders. That part
-isn't in the repo yet.
+Group similar photos, review them on a contact sheet, and save your choices
+locally. There is also a small preference-ranker workflow and a
+[local video studio](https://github.com/datdatasciguy/photo-select-lab#local-video-studio)
+for clip ranges, masks, contact sheets, and side-by-side result checks. The
+studio is a viewer and measurement tool today; it does not run an edit model.
 
 ### [Tools](https://github.com/datdatasciguy/tools)
 
-An older collection of scripts I made to save time on data science chores.
-`EDA_functions.py` covers single-variable and pairwise exploration, plots,
-outlier flags, Cramér's V and correlation ratio, and statistical tests.
-`optimizeCommand` uses YAML-defined Optuna trials to tune command-line
-parameters, watch runtimes and errors, run local or SSH workers, and save
-optimization plots. `kaggle.py` downloads and extracts datasets; `ruler.py`
-marks column positions in fixed-width text. It's a shelf of standalone
-utilities, not one end-to-end package.
-
-### Piano, eventually
-
-Finding the next piece to learn, cleaning up messy piece names, and trying out
-some recommendations. Still in the ideas stage. Plenty of room to overthink
-what to practice next.
+Older standalone scripts for exploratory analysis, command-line tuning,
+dataset downloads, and fixed-width text. They are a toolbox, not one package.
