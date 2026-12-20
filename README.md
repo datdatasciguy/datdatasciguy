@@ -1,40 +1,41 @@
 # Hey, I'm Ed
 
-I work in data science, mostly fraud modeling and data engineering. Outside
-work, I play tennis and piano, take photos, and build tools for questions I keep
-running into.
+I work in data science, mostly fraud modeling and data engineering. Away from
+work, I play tennis and piano, take photos, and build little tools for things I
+want to understand better.
 
 ## Projects
 
 ### [Ministry Search RAG](https://github.com/datdatasciguy/ministry-rag-lab)
 
-A local reader for books, Bible verses, footnotes, and songs you supply. It
-combines keyword and embedding search, shows the passages behind each answer,
-and lets you open more context around a citation. A local model can answer from
-those passages or run a longer, checkpointed research pass. I added checks for
-citations and quotations, but they cannot prove every claim is supported.
-[Desktop installer previews](https://github.com/datdatasciguy/ministry-rag-lab/releases)
-are available. The repo contains code and
-[pipeline notes](https://github.com/datdatasciguy/ministry-rag-lab/blob/main/docs/model_and_retrieval.md),
-not the books, lyrics, indexes, or model weights. This is retrieval and local
-model integration; I did not train the answer model.
+A local reading assistant for a collection you supply. Search books, Bible
+verses, footnotes, and songs, then read the passages behind an answer or open
+more context around a citation. A local model can draft answers and run longer
+research sessions with checkpoints. Citation and exact-quote checks catch some
+mistakes; you still need to read the evidence.
+
+The repo has code, [pipeline notes](https://github.com/datdatasciguy/ministry-rag-lab/blob/main/docs/model_and_retrieval.md),
+and [desktop installer previews](https://github.com/datdatasciguy/ministry-rag-lab/releases).
+Books, lyrics, indexes, and model weights stay local. I integrated pretrained
+models with retrieval; I did not train or fine-tune them.
 
 ### [Tennis Match Lab](https://github.com/datdatasciguy/tennis-match-lab)
 
-Compare serve and return rates from volunteer-charted matches, then look at
-point-code style features and gaps between players. The reports keep sample
-counts and missing data in view, because a sparse grass-court sample should not
-settle a tennis argument.
+Compare serve and return rates from volunteer-charted matches with date and
+surface filters. The same filters can show shot-code features and gaps between
+players.
+Sample counts and missing data stay next to the rates, so a thin grass-court
+sample does not get treated like a verdict.
 
 ### [Photo Select Lab](https://github.com/datdatasciguy/photo-select-lab)
 
-Group similar photos, review them on a contact sheet, and save your choices
-locally. There is also a small preference-ranker workflow and a
-[local video studio](https://github.com/datdatasciguy/photo-select-lab#local-video-studio)
-for clip ranges, masks, contact sheets, and side-by-side result checks. The
-studio is a viewer and measurement tool today; it does not run an edit model.
+Group similar photos, review them on a contact sheet, and save Keep, Reject, or
+Unsure choices locally. A small preference ranker learns from reviewed choices.
+The [local video studio](https://github.com/datdatasciguy/photo-select-lab#local-video-studio)
+helps inspect clip ranges, masks, contact sheets, and side-by-side results. It
+reviews and measures edits; it does not run an edit model.
 
 ### [Tools](https://github.com/datdatasciguy/tools)
 
 Older standalone scripts for exploratory analysis, command-line tuning,
-dataset downloads, and fixed-width text. They are a toolbox, not one package.
+dataset downloads, and fixed-width text. A toolbox rather than one package.
