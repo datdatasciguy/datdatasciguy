@@ -21,11 +21,11 @@ models with retrieval; I did not train or fine-tune them.
 
 ### [Transaction Sequence Lab](https://github.com/datdatasciguy/transaction-sequence-lab)
 
-Licensed public HMRC spending rows become dated supplier-day tokens. A small
-causal Transformer uses up to eight earlier days to predict the next expense
-category, with a frequency lookup and majority guess beside it on the same
-later 2025 slice. This is not a fraud detector; the CSVs and model weights stay
-out of the repo.
+Licensed public HMRC spending rows feed two small causal models: one summarizes
+each supplier day, and the other treats earlier transaction rows as tokens
+without assuming a same-day order. Both predict the next expense category and
+report results beside simple frequency baselines on a later 2025 slice. This is
+not a fraud detector; the CSVs and model weights stay out of the repo.
 
 ### [Tennis Match Lab](https://github.com/datdatasciguy/tennis-match-lab)
 
